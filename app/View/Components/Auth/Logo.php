@@ -1,12 +1,12 @@
 <?php
 
-namespace App\View\Components\Landing;
+namespace App\View\Components\Auth;
 
 use Closure;
 use Illuminate\Contracts\View\View;
 use Illuminate\View\Component;
 
-class FeaturesGrid extends Component
+class Logo extends Component
 {
     /**
      * Create a new component instance.
@@ -21,6 +21,6 @@ class FeaturesGrid extends Component
      */
     public function render(): View|Closure|string
     {
-        return view('components.landing.features-grid');
+        return view('components.auth.logo');
     }
 }

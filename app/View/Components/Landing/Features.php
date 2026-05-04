@@ -6,7 +6,7 @@ use Closure;
 use Illuminate\Contracts\View\View;
 use Illuminate\View\Component;
 
-class HowItWorks extends Component
+class Features extends Component
 {
     /**
      * Create a new component instance.
@@ -21,6 +21,6 @@ class HowItWorks extends Component
      */
     public function render(): View|Closure|string
     {
-        return view('components.landing.how-it-works');
+        return view('components.landing.features');
     }
 }

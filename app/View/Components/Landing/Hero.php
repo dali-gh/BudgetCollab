@@ -6,7 +6,7 @@ use Closure;
 use Illuminate\Contracts\View\View;
 use Illuminate\View\Component;
 
-class AlertBanner extends Component
+class Hero extends Component
 {
     /**
      * Create a new component instance.
@@ -21,6 +21,6 @@ class AlertBanner extends Component
      */
     public function render(): View|Closure|string
     {
-        return view('components.landing.alert-banner');
+        return view('components.landing.hero');
     }
 }
