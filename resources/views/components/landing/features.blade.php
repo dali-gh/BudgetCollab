@@ -38,7 +38,7 @@
                 </span>
                 <h3 class="font-display font-bold text-[1.05rem] text-[#1a1a2e] mb-2.5">Alertes intelligentes</h3>
                 <p class="text-sm text-gray-500 leading-relaxed">
-                    Recevez des notifications automatiques lorsque vous approchez de vos limites budgétaires ou lors de transactions inhabituelles.
+                    Consultez des alertes visuelles lorsque vous approchez de vos limites budgétaires ou lors de transactions inhabituelles.
                 </p>
             </div>
  

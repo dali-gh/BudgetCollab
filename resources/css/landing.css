@@ -1,0 +1,8 @@
+.landing-section {
+    padding-block: 4rem;
+}
+
+.landing-container {
+    width: min(1120px, calc(100% - 2rem));
+    margin-inline: auto;
+}
