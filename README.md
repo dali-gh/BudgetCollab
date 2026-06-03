@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
@@ -56,3 +57,7 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+=======
+# BudgetCollab
+BudgetCollab is a collaborative budgeting app built with Laravel 12, Blade, Tailwind CSS, and SQLite. It supports Socialite authentication, real-time notifications, and budget sharing features, allowing users to create, join, and manage shared budgets with a simple and responsive UI.
+>>>>>>> 5043c339fa1416a48d30b602045d87bf84e91e59
